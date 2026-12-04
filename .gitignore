@@ -22,8 +22,6 @@ logs/
 .DS_Store
 Thumbs.db
 
-# Claude Code internals
-.claude/
 
 # Editor
 .vscode/
